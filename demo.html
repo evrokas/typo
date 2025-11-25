@@ -1,0 +1,79 @@
+<!-- demo.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PMS Design System Demo</title>
+  <link rel="stylesheet" href="design-guide.css">
+</head>
+<body>
+  <div class="c-container">
+    <h1 class="c-title">Patient Management System – Design System Demo</h1>
+
+    <section>
+      <h2 class="c-section-title">Buttons</h2>
+      <button class="c-btn c-btn--primary">Primary</button>
+      <button class="c-btn c-btn--neutral">Neutral</button>
+      <button class="c-btn c-btn--danger">Danger</button>
+    </section>
+
+    <section>
+      <h2 class="c-section-title">Patient Card</h2>
+      <div class="c-patient-card">
+        <div>
+          <div class="c-patient-name">John Doe</div>
+          <div class="c-patient-meta">Age: 45 · ID: 2025-00123</div>
+        </div>
+        <div class="c-status c-status--active">ACTIVE</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="c-section-title">Appointment Slots</h2>
+      <div style="display:flex; gap:var(--space-sm);">
+        <div class="c-slot">10:00</div>
+        <div class="c-slot">10:15</div>
+        <div class="c-slot c-slot--booked">10:30</div>
+        <div class="c-slot">10:45</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="c-section-title">Form Elements</h2>
+      <label class="c-label" for="email">Email</label>
+      <input id="email" class="c-input" type="text" placeholder="john@doe.com">
+    </section>
+
+      <!-- Table Demo -->
+    <section class="pms-section">
+      <h2 class="pms-section-title">Table</h2>
+      <table class="pms-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Diagnosis</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Maria Papadopoulou</td>
+            <td>Disc Herniation</td>
+            <td><span class="badge badge-green">Active</span></td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>Giorgos Anagnostou</td>
+            <td>Hydrocephalus</td>
+            <td><span class="badge badge-yellow">Follow-up</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </div>
+</body>
+</html>

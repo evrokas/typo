@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Management System - Design System Demo</title>
+    <link rel="stylesheet" href="styles/design-tokens.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="p-6 mb-8">
+            <h1 class="page-title">🏥 Patient Management System</h1>
+            <p class="body-large mt-2" style="color: var(--color-gray-600);">
+                Design System Demo - Healthcare UI Components
+            </p>
+        </header>
+
+        <!-- Colors Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Color Palette</h2>
+            <div class="color-grid">
+                <!-- Primary Colors -->
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-primary-500);">Primary 500</div>
+                    <div class="color-info">
+                        <div class="name">Primary Blue</div>
+                        <div class="value">#0ea5e9</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-success-500); color: white;">Success 500</div>
+                    <div class="color-info">
+                        <div class="name">Success Green</div>
+                        <div class="value">#10b981</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-warning-500); color: white;">Warning 500</div>
+                    <div class="color-info">
+                        <div class="name">Warning Amber</div>
+                        <div class="value">#f59e0b</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-error-500); color: white;">Error 500</div>
+                    <div class="color-info">
+                        <div class="name">Error Red</div>
+                        <div class="value">#ef4444</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status Colors -->
+            <h3 class="subheader mt-8">Patient Status Colors</h3>
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-status-critical); color: white;">Critical</div>
+                    <div class="color-info">
+                        <div class="name">Critical Status</div>
+                        <div class="value">#dc2626</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-status-serious); color: white;">Serious</div>
+                    <div class="color-info">
+                        <div class="name">Serious Status</div>
+                        <div class="value">#f97316</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-status-stable); color: white;">Stable</div>
+                    <div class="color-info">
+                        <div class="name">Stable Status</div>
+                        <div class="value">#10b981</div>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-sample" style="background-color: var(--color-status-discharged); color: white;">Discharged</div>
+                    <div class="color-info">
+                        <div class="name">Discharged Status</div>
+                        <div class="value">#6b7280</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Typography</h2>
+            <div class="grid gap-6">
+                <div>
+                    <h1 class="page-title">Page Title (Inter Bold 1.875rem)</h1>
+                    <p class="caption">Used for main page headings</p>
+                </div>
+                <div>
+                    <h2 class="section-header">Section Header (Inter Semibold 1.5rem)</h2>
+                    <p class="caption">Used for section headings</p>
+                </div>
+                <div>
+                    <h3 class="subheader">Subheader (Inter Semibold 1.25rem)</h3>
+                    <p class="caption">Used for subsection headings</p>
+                </div>
+                <div>
+                    <p class="body-large">Body Large - This is larger body text used for important content. (Inter Regular 1.125rem)</p>
+                    <p class="body-regular">Body Regular - This is standard body text used for most content. (Inter Regular 1rem)</p>
+                    <p class="label">LABEL TEXT - UPPERCASE LABELS</p>
+                    <p class="caption">Caption - This is smaller text used for descriptions and metadata.</p>
+                    <p class="monospace">Monospace - Used for medical codes and technical data.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buttons Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Buttons</h2>
+            <div class="grid gap-6">
+                <div class="component-preview">
+                    <h3 class="subheader">Primary Actions</h3>
+                    <div class="flex gap-4 mt-4">
+                        <button class="btn btn-primary">Add New Patient</button>
+                        <button class="btn btn-primary">Schedule Appointment</button>
+                        <button class="btn btn-primary">Save Changes</button>
+                    </div>
+                </div>
+                
+                <div class="component-preview">
+                    <h3 class="subheader">Secondary Actions</h3>
+                    <div class="flex gap-4 mt-4">
+                        <button class="btn btn-secondary">Edit Profile</button>
+                        <button class="btn btn-secondary">View History</button>
+                        <button class="btn btn-secondary">Cancel</button>
+                    </div>
+                </div>
+
+                <div class="component-preview">
+                    <h3 class="subheader">Critical Actions</h3>
+                    <div class="flex gap-4 mt-4">
+                        <button class="btn btn-critical">Emergency Alert</button>
+                        <button class="btn btn-success">Mark as Stable</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Status Badges Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Patient Status Badges</h2>
+            <div class="flex gap-4">
+                <span class="status-badge status-critical">Critical</span>
+                <span class="status-badge status-serious">Serious</span>
+                <span class="status-badge status-stable">Stable</span>
+                <span class="status-badge status-discharged">Discharged</span>
+            </div>
+        </section>
+
+        <!-- Cards Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Card Components</h2>
+            <div class="demo-grid">
+                <!-- Patient Card -->
+                <div class="patient-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="subheader">John Smith</h3>
+                            <p class="body-regular mb-2">Patient ID: P-12345 • 65 years</p>
+                            <span class="status-badge status-stable">Stable</span>
+                        </div>
+                        <button class="btn btn-secondary">View Details</button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-4">
+                        <div class="vital-card">
+                            <p class="caption">Blood Pressure</p>
+                            <p class="body-regular" style="font-weight: var(--font-semibold);">120/80 mmHg</p>
+                        </div>
+                        <div class="vital-card">
+                            <p class="caption">Last Visit</p>
+                            <p class="body-regular" style="font-weight: var(--font-semibold);">Feb 12, 2024</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alert Card -->
+                <div class="alert-card">
+                    <div class="flex items-center gap-3">
+                        <span class="status-badge status-critical">Alert</span>
+                        <div>
+                            <h4 class="body-regular" style="font-weight: var(--font-semibold);">Critical Lab Results</h4>
+                            <p class="caption">High potassium levels detected. Requires immediate attention.</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-critical mt-3">Acknowledge Alert</button>
+                </div>
+
+                <!-- Info Card -->
+                <div class="info-card">
+                    <h4 class="body-regular" style="font-weight: var(--font-semibold);">Upcoming Appointment</h4>
+                    <p class="body-regular mt-2">Follow-up consultation with Dr. Wilson</p>
+                    <p class="caption mt-1">Tomorrow at 2:00 PM • Room 304</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Elements Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Form Elements</h2>
+            <div class="grid grid-cols-2 gap-8">
+                <div>
+                    <h3 class="subheader">Patient Information Form</h3>
+                    <div class="form-group">
+                        <label class="form-label" for="patient-name">Full Name</label>
+                        <input type="text" id="patient-name" class="input-field" placeholder="Enter patient name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="patient-dob">Date of Birth</label>
+                        <input type="date" id="patient-dob" class="input-field">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="patient-status">Status</label>
+                        <select id="patient-status" class="input-field1 select-field">
+                            <option>Critical</option>
+                            <option>Serious</option>
+                            <option>Stable</option>
+                            <option>Discharged</option>
+                        </select>
+                    </div>
+
+                    <!-- Change this section in the Form Elements -->
+                    <div class="form-group">
+                        <label class="form-label" for="patient-status">Status</label>
+                        <select id="patient-status" class="select-field">
+                            <option value="">Select patient status</option>
+                            <option value="critical">Critical</option>
+                            <option value="serious">Serious</option>
+                            <option value="stable" selected>Stable</option>
+                            <option value="discharged">Discharged</option>
+                        </select>
+                    </div>
+
+                    <!-- You can also add a medical-specific select if needed -->
+                    <div class="form-group">
+                        <label class="form-label" for="department">Medical Department</label>
+                        <select id="department" class="select-field select-medical">
+                            <option value="">Select department</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="neurology">Neurology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="emergency">Emergency Medicine</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="medical-code">Medical Code</label>
+                        <input type="text" id="medical-code" class="input-field medical-input" placeholder="ICD-10 Code">
+                    </div>
+                    <button class="btn btn-primary">Save Patient Record</button>
+                </div>
+
+                <div class="sidebar">
+                    <h3 class="subheader" style="color: white;">Navigation Sidebar</h3>
+                    <nav class="sidebar-nav mt-4">
+                        <a href="#" class="active">Dashboard</a>
+                        <a href="#">Patients</a>
+                        <a href="#">Appointments</a>
+                        <a href="#">Medical Records</a>
+                        <a href="#">Laboratory</a>
+                        <a href="#">Billing</a>
+                        <a href="#">Settings</a>
+                    </nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layout Demo -->
+        <section class="demo-section">
+            <h2 class="section-header">Layout Grid</h2>
+            <div class="grid grid-cols-3 gap-6">
+                <div class="vital-card">
+                    <p class="caption">Total Patients</p>
+                    <p class="page-title">1,247</p>
+                    <p class="caption" style="color: var(--color-success-500);">↑ 12% this month</p>
+                </div>
+                <div class="vital-card">
+                    <p class="caption">Appointments Today</p>
+                    <p class="page-title">28</p>
+                    <p class="caption" style="color: var(--color-warning-500);">3 pending</p>
+                </div>
+                <div class="vital-card">
+                    <p class="caption">Available Beds</p>
+                    <p class="page-title">12</p>
+                    <p class="caption" style="color: var(--color-error-500);">85% occupancy</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="p-8 text-center" style="color: var(--color-gray-500);">
+            <p class="body-regular">Patient Management System Design System Demo</p>
+            <p class="caption mt-2">Built with healthcare usability and accessibility in mind</p>
+        </footer>
+    </div>
+</body>
+</html>
