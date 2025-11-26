@@ -279,3 +279,224 @@
   background: var(--color-gray-800);
   color: white;
 }
+
+
+/* ==================== */
+/* TABLE COMPONENTS */
+/* ==================== */
+
+/* Base Table Styles */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  font-size: var(--text-sm);
+}
+
+/* Table Header */
+.table__header {
+  background-color: var(--color-gray-50);
+  border-bottom: var(--border-width-2) solid var(--color-gray-200);
+}
+
+.table__header-cell {
+  padding: var(--space-4) var(--space-4);
+  text-align: left;
+  font-weight: var(--font-semibold);
+  color: var(--color-gray-700);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Table Body */
+.table__body {
+  background-color: white;
+}
+
+.table__row {
+  border-bottom: var(--border-width) solid var(--color-gray-100);
+  transition: background-color 0.2s ease;
+}
+
+.table__row:hover {
+  background-color: var(--color-gray-50);
+}
+
+.table__row--critical {
+  background-color: #fef2f2;
+  border-left: var(--border-width-2) solid var(--color-status-critical);
+}
+
+.table__row--critical:hover {
+  background-color: #fecaca;
+}
+
+.table__row--serious {
+  background-color: #fffbeb;
+  border-left: var(--border-width-2) solid var(--color-status-serious);
+}
+
+.table__row--serious:hover {
+  background-color: #fed7aa;
+}
+
+/* Table Cells */
+.table__cell {
+  padding: var(--space-4) var(--space-4);
+  color: var(--color-gray-700);
+  vertical-align: middle;
+}
+
+.table__cell--compact {
+  padding: var(--space-3) var(--space-4);
+}
+
+.table__cell--center {
+  text-align: center;
+}
+
+.table__cell--right {
+  text-align: right;
+}
+
+/* Table Footer */
+.table__footer {
+  background-color: var(--color-gray-50);
+  border-top: var(--border-width-2) solid var(--color-gray-200);
+}
+
+.table__footer-cell {
+  padding: var(--space-4) var(--space-4);
+  font-weight: var(--font-semibold);
+  color: var(--color-gray-700);
+}
+
+/* Table Variants */
+.table--bordered {
+  border: var(--border-width) solid var(--color-gray-200);
+}
+
+.table--striped .table__row:nth-child(even) {
+  background-color: var(--color-gray-50);
+}
+
+.table--striped .table__row:nth-child(even):hover {
+  background-color: var(--color-gray-100);
+}
+
+.table--hover .table__row {
+  cursor: pointer;
+}
+
+/* Compact Table */
+.table--compact .table__header-cell,
+.table--compact .table__cell {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-xs);
+}
+
+/* Medical Data Table */
+.table--medical .table__cell {
+  font-family: var(--font-monospace);
+  font-size: var(--text-xs);
+}
+
+/* Table Actions */
+.table-actions {
+  display: flex;
+  gap: var(--space-2);
+  justify-content: flex-end;
+}
+
+.table-action {
+  padding: var(--space-1) var(--space-2);
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  color: var(--color-gray-500);
+  transition: all 0.2s ease;
+}
+
+.table-action:hover {
+  background-color: var(--color-gray-200);
+  color: var(--color-gray-700);
+}
+
+.table-action--view:hover {
+  color: var(--color-primary-600);
+}
+
+.table-action--edit:hover {
+  color: var(--color-warning-600);
+}
+
+.table-action--delete:hover {
+  color: var(--color-error-600);
+}
+
+/* Empty State */
+.table__empty {
+  padding: var(--space-12) var(--space-8);
+  text-align: center;
+  color: var(--color-gray-500);
+}
+
+.table__empty-icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-4);
+  opacity: 0.5;
+}
+
+/* Responsive Tables */
+.table-container {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+}
+
+@media (max-width: 768px) {
+  .table--responsive {
+    min-width: 600px;
+  }
+  
+  .table__header-cell--hide-mobile,
+  .table__cell--hide-mobile {
+    display: none;
+  }
+}
+
+/* Table Status Indicators */
+.table-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-indicator--critical {
+  background-color: var(--color-status-critical);
+}
+
+.status-indicator--serious {
+  background-color: var(--color-status-serious);
+}
+
+.status-indicator--stable {
+  background-color: var(--color-status-stable);
+}
+
+.status-indicator--discharged {
+  background-color: var(--color-status-discharged);
+}
+
+
