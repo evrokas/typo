@@ -525,7 +525,152 @@
             </div>
         </section>
 
+        <!-- Textarea Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Textarea Components</h2>
+            
+            <div class="grid grid-cols-2 gap-8">
+                <!-- Left Column - Basic Textareas -->
+                <div>
+                    <h3 class="subheader">Medical Documentation</h3>
+                    
+                    <!-- Clinical Assessment -->
+                    <div class="form-group">
+                        <label class="form-label" for="clinical-assessment">Clinical Assessment</label>
+                        <textarea 
+                            id="clinical-assessment" 
+                            class="textarea-field" 
+                            placeholder="Document patient presentation, vital signs, physical exam findings..."
+                            rows="5"
+                        >Patient presents with acute onset chest pain radiating to left arm. BP 150/95, HR 110, O2 sat 96%. ECG shows ST elevation in anterior leads.</textarea>
+                    </div>
 
+                    <!-- Treatment Plan -->
+                    <div class="form-group">
+                        <label class="form-label" for="treatment-plan">Treatment Plan</label>
+                        <textarea 
+                            id="treatment-plan" 
+                            class="textarea-field textarea-field--success" 
+                            placeholder="Outline treatment approach, medications, follow-up..."
+                            rows="4"
+                        >1. Administer aspirin 325mg
+        2. Start nitroglycerin drip
+        3. Cardiology consult for possible cath lab
+        4. Monitor vitals every 15 minutes</textarea>
+                    </div>
+
+                    <!-- Progress Notes -->
+                    <div class="form-group">
+                        <div class="textarea-group__label">
+                            <label class="form-label" for="progress-notes">Progress Notes</label>
+                            <span class="textarea-counter textarea-counter--warning">480/500 characters</span>
+                        </div>
+                        <textarea 
+                            id="progress-notes" 
+                            class="textarea-field" 
+                            placeholder="SOAP format: Subjective, Objective, Assessment, Plan"
+                            maxlength="500"
+                            rows="6"
+                        >S: Patient reports chest pain improved from 8/10 to 3/10 after nitroglycerin.
+        O: BP now 130/80, HR 85, O2 sat 98%. ECG shows resolving ST elevation.
+        A: Responding well to initial treatment for acute coronary syndrome.
+        P: Continue current management, prepare for transfer to cath lab.</textarea>
+                    </div>
+                </div>
+
+                <!-- Right Column - Specialized Textareas -->
+                <div>
+                    <h3 class="subheader">Specialized Inputs</h3>
+                    
+                    <!-- Medical Coding -->
+                    <div class="form-group">
+                        <label class="form-label" for="medical-coding">Medical Coding Notes</label>
+                        <textarea 
+                            id="medical-coding" 
+                            class="textarea-field textarea-field--medical" 
+                            placeholder="ICD-10 codes, CPT codes, and coding notes..."
+                            rows="4"
+                        >ICD-10: I21.01 - STEMI involving left main coronary artery
+        CPT: 92941 - Percutaneous transluminal coronary angioplasty
+        DRG: 247 - PCI with AMI</textarea>
+                    </div>
+
+                    <!-- Error State Example -->
+                    <div class="form-group">
+                        <label class="form-label" for="patient-history">Patient History</label>
+                        <textarea 
+                            id="patient-history" 
+                            class="textarea-field textarea-field--error" 
+                            placeholder="Medical history, allergies, medications..."
+                            rows="3"
+                            required
+                        ></textarea>
+                        <p class="caption" style="color: var(--color-error-500);">
+                            ⚠️ Patient history is required for new admissions
+                        </p>
+                    </div>
+
+                    <!-- Disabled State -->
+                    <div class="form-group">
+                        <label class="form-label" for="discharge-summary">Discharge Summary</label>
+                        <textarea 
+                            id="discharge-summary" 
+                            class="textarea-field" 
+                            disabled
+                            rows="3"
+                        >This patient has been discharged. Records are locked and cannot be modified.</textarea>
+                        <p class="caption">Discharge summaries are read-only after patient discharge</p>
+                    </div>
+
+                    <!-- Resize Examples -->
+                    <div class="form-group">
+                        <label class="form-label" for="resize-demo">Resize Options</label>
+                        <select class="select-field mb-3" onchange="document.getElementById('resize-demo').className = 'textarea-field ' + this.value">
+                            <option value="textarea-field--resize-vertical">Vertical Resize (Default)</option>
+                            <option value="textarea-field--resize-none">No Resize</option>
+                            <option value="textarea-field--resize-both">Both Directions</option>
+                            <option value="textarea-field--resize-horizontal">Horizontal Only</option>
+                        </select>
+                        <textarea 
+                            id="resize-demo" 
+                            class="textarea-field textarea-field--resize-vertical" 
+                            placeholder="Try changing the resize option above..."
+                            rows="3"
+                        >Notice how the resize handle changes behavior based on the selected option.</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Notes Example -->
+            <div class="mt-8">
+                <h3 class="subheader">Emergency Response Notes</h3>
+                <div class="alert-card">
+                    <div class="form-group">
+                        <div class="textarea-group__label">
+                            <label class="form-label" for="emergency-notes">
+                                <span style="color: var(--color-error-500);">🚨 Emergency Response Notes</span>
+                            </label>
+                            <span class="textarea-group__required">REQUIRED FOR ALL CRITICAL EVENTS</span>
+                        </div>
+                        <textarea 
+                            id="emergency-notes" 
+                            class="textarea-field textarea-field--large" 
+                            placeholder="Document emergency response, interventions, team actions, and patient response..."
+                            rows="6"
+                        >15:32 - Code Blue called, patient unresponsive
+        15:33 - CPR initiated, AED applied
+        15:34 - Shock advised, 200J delivered
+        15:35 - Return of spontaneous circulation
+        15:36 - Vital signs: BP 90/60, HR 110, O2 sat 92%
+        15:37 - Transfer to ICU arranged</textarea>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="textarea-counter">284/2000 characters</span>
+                            <button class="btn btn-critical">🚨 Mark as Critical Event</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
 
         <footer class="p-8 text-center" style="color: var(--color-gray-500);">

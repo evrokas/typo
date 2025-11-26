@@ -95,3 +95,135 @@ html
   </td>
   <td class="table__cell">2 hours ago</td>
 </tr>
+
+
+
+
+
+2. HTML Textarea Usage Rules
+A. Basic Textarea Structure
+html
+
+<!-- ✅ DO - Use proper textarea structure -->
+<div class="form-group">
+  <label class="form-label" for="patient-notes">Clinical Notes</label>
+  <textarea 
+    id="patient-notes" 
+    class="textarea-field" 
+    placeholder="Enter patient assessment, observations, and treatment notes..."
+    rows="4"
+  ></textarea>
+</div>
+
+<!-- ✅ DO - With character counter -->
+<div class="form-group">
+  <label class="form-label" for="summary">Case Summary</label>
+  <textarea 
+    id="summary" 
+    class="textarea-field" 
+    placeholder="Brief case summary..."
+    maxlength="500"
+  ></textarea>
+  <span class="textarea-counter">0/500 characters</span>
+</div>
+
+<!-- ❌ DON'T - Avoid inline styles and missing labels -->
+<textarea style="width: 100%; height: 100px;"></textarea>
+
+B. Textarea Variants
+html
+
+<!-- Medical Notes Textarea -->
+<div class="form-group">
+  <label class="form-label" for="medical-notes">Medical Notes</label>
+  <textarea 
+    id="medical-notes" 
+    class="textarea-field textarea-field--medical" 
+    placeholder="SOAP notes, medical observations..."
+    rows="6"
+  ></textarea>
+</div>
+
+<!-- Compact Textarea -->
+<div class="form-group">
+  <label class="form-label" for="short-notes">Brief Notes</label>
+  <textarea 
+    id="short-notes" 
+    class="textarea-field textarea-field--compact" 
+    placeholder="Short notes..."
+  ></textarea>
+</div>
+
+<!-- Large Textarea -->
+<div class="form-group">
+  <label class="form-label" for="detailed-notes">Detailed Assessment</label>
+  <textarea 
+    id="detailed-notes" 
+    class="textarea-field textarea-field--large" 
+    placeholder="Comprehensive patient assessment..."
+    rows="8"
+  ></textarea>
+</div>
+
+C. Textarea States
+html
+
+<!-- Error State -->
+<div class="form-group">
+  <label class="form-label" for="diagnosis">Diagnosis</label>
+  <textarea 
+    id="diagnosis" 
+    class="textarea-field textarea-field--error" 
+    placeholder="Enter diagnosis..."
+    required
+  ></textarea>
+  <p class="caption" style="color: var(--color-error-500);">This field is required</p>
+</div>
+
+<!-- Success State -->
+<div class="form-group">
+  <label class="form-label" for="treatment-plan">Treatment Plan</label>
+  <textarea 
+    id="treatment-plan" 
+    class="textarea-field textarea-field--success" 
+    placeholder="Treatment plan details..."
+  >Completed and reviewed with patient.</textarea>
+</div>
+
+<!-- Disabled State -->
+<div class="form-group">
+  <label class="form-label" for="archived-notes">Archived Notes</label>
+  <textarea 
+    id="archived-notes" 
+    class="textarea-field" 
+    disabled
+  >This patient record has been archived and cannot be modified.</textarea>
+</div>
+
+<!-- Readonly State -->
+<div class="form-group">
+  <label class="form-label" for="previous-notes">Previous Visit Notes</label>
+  <textarea 
+    id="previous-notes" 
+    class="textarea-field textarea-field--readonly" 
+    readonly
+  >Patient presented with mild symptoms. Prescribed medication and scheduled follow-up.</textarea>
+</div>
+
+D. Resize Variants
+html
+
+<!-- No Resize -->
+<textarea class="textarea-field textarea-field--resize-none">Cannot be resized</textarea>
+
+<!-- Horizontal Only -->
+<textarea class="textarea-field textarea-field--resize-horizontal">Horizontal resize only</textarea>
+
+<!-- Vertical Only (default) -->
+<textarea class="textarea-field textarea-field--resize-vertical">Vertical resize only</textarea>
+
+<!-- Both Directions -->
+<textarea class="textarea-field textarea-field--resize-both">Resize both directions</textarea>
+
+3. Demo HTML Section
+
