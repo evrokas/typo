@@ -846,6 +846,124 @@
             </div>
         </section>
 
+
+        <!-- Medical Reports Viewer Section -->
+        <section class="demo-section">
+            <h2 class="section-header">Medical Reports Viewer</h2>
+            
+            <div class="medical-reports-viewer" id="medical-reports-viewer">
+                <!-- Header -->
+                <div class="reports-viewer__header">
+                    <h3 class="reports-viewer__title">Patient Medical Imaging & Reports</h3>
+                    <p class="reports-viewer__subtitle">John Smith (Patient ID: P-12345) • 65 years</p>
+                </div>
+
+                <!-- Body -->
+                <div class="reports-viewer__body">
+                    <!-- Reports List Sidebar -->
+                    <div class="reports-list">
+                        <div class="reports-list__header">
+                            <input type="text" class="input-field reports-list__search" placeholder="Search reports...">
+                            <button class="btn btn-primary btn-add-report">+ Add</button>
+                        </div>
+                        <div class="reports-list__items">
+                            <!-- Reports will be dynamically inserted here -->
+                        </div>
+                    </div>
+
+                    <!-- Report Preview Area -->
+                    <div class="report-preview">
+                        <div class="report-preview__header">
+                            <h4 class="report-preview__title">Select a report to view</h4>
+                            <div class="report-preview__actions">
+                                <button class="btn btn-secondary">Print</button>
+                                <button class="btn btn-secondary">Download</button>
+                                <button class="btn btn-primary">Share</button>
+                            </div>
+                        </div>
+
+                        <div class="report-preview__content">
+                            <!-- Document Preview -->
+                            <div class="document-preview">
+                                <div class="document-preview__header">
+                                    <h5 class="document-preview__title">Document Preview</h5>
+                                    <div class="document-preview__actions">
+                                        <button class="btn btn-secondary" style="padding: var(--space-1) var(--space-2); font-size: var(--text-xs);">Zoom</button>
+                                        <button class="btn btn-secondary" style="padding: var(--space-1) var(--space-2); font-size: var(--text-xs);">Rotate</button>
+                                        <button class="btn btn-secondary" style="padding: var(--space-1) var(--space-2); font-size: var(--text-xs);">Measure</button>
+                                    </div>
+                                </div>
+                                <div class="document-preview__body">
+                                    <!-- Document content will be dynamically inserted here -->
+                                </div>
+                            </div>
+
+                            <!-- Notes Section -->
+                            <div class="report-notes">
+                                <div class="report-notes__header">
+                                    <h5 class="report-notes__title">Clinical Notes</h5>
+                                </div>
+                                <div class="report-notes__body">
+                                    <textarea class="textarea-field report-notes__textarea" placeholder="Add clinical observations, findings, or follow-up recommendations..."></textarea>
+                                    <div class="report-notes__meta">
+                                        <span class="report-notes__author">By Dr. Smith</span>
+                                        <span class="report-notes__date">Last modified: Feb 15, 2024 14:30</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thumbnails Grid -->
+                        <div class="thumbnails-grid">
+                            <!-- Thumbnails will be dynamically inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Demo Controls -->
+            <div class="mt-6 p-4 bg-gray-50 rounded-lg">
+                <h4 class="subheader mb-3">Demo Controls</h4>
+                <div class="flex gap-3 flex-wrap">
+                    <button class="btn btn-secondary" onclick="medicalReportsViewer.addReport({
+                        type: 'xray',
+                        title: 'Knee X-Ray - Lateral View',
+                        description: 'Post-operative follow-up, right knee replacement',
+                        date: new Date().toISOString().split('T')[0],
+                        status: 'pending',
+                        fileUrl: '#',
+                        thumbnailUrl: null,
+                        note: 'Assessing hardware placement and bone healing.',
+                        author: 'Dr. Wilson'
+                    })">Add X-Ray Report</button>
+                    
+                    <button class="btn btn-secondary" onclick="medicalReportsViewer.addReport({
+                        type: 'pdf',
+                        title: 'Recent Blood Work',
+                        description: 'Complete metabolic panel and lipid profile',
+                        date: new Date().toISOString().split('T')[0],
+                        status: 'reviewed',
+                        fileUrl: '#',
+                        thumbnailUrl: null,
+                        note: 'All values within normal ranges. Patient responding well to medication.',
+                        author: 'Dr. Davis'
+                    })">Add Lab Report</button>
+                    
+                    <button class="btn btn-critical" onclick="medicalReportsViewer.addReport({
+                        type: 'mri',
+                        title: 'Emergency Head CT',
+                        description: 'Non-contrast head CT for trauma assessment',
+                        date: new Date().toISOString().split('T')[0],
+                        status: 'critical',
+                        fileUrl: '#',
+                        thumbnailUrl: null,
+                        note: 'URGENT: Subdural hematoma detected. Neurosurgery consult required immediately.',
+                        author: 'Dr. Emergency'
+                    })">Add Critical Report</button>
+                </div>
+            </div>
+        </section>
+
         <footer class="p-8 text-center" style="color: var(--color-gray-500);">
             <p class="body-regular">Patient Management System Design System Demo</p>
             <p class="caption mt-2">Built with healthcare usability and accessibility in mind</p>
@@ -854,5 +972,6 @@
 
     <script src="scripts/scripts.js"></script>
     <script src="scripts/file-upload.js"></script>
+    <script src="scripts/medical-reports.js"></script>
 </body>
 </html>
