@@ -673,6 +673,179 @@
         </section>
 
 
+        <!-- File Upload Section -->
+        <section class="demo-section">
+            <h2 class="section-header">File Upload Components</h2>
+            
+            <div class="grid grid-cols-2 gap-8">
+                <!-- Left Column - Basic File Inputs -->
+                <div>
+                    <h3 class="subheader">Medical Document Upload</h3>
+                    
+                    <!-- Single File Input -->
+                    <div class="form-group">
+                        <label class="form-label">Patient Photo</label>
+                        <div class="file-input-wrapper">
+                            <input type="file" class="file-input-native" accept="image/*" id="patient-photo">
+                            <button type="button" class="file-input-trigger">
+                                📁 Choose Photo
+                            </button>
+                            <div class="file-input-display mt-2">
+                                <div class="file-info">
+                                    <div class="file-icon">🖼️</div>
+                                    <div class="file-details">
+                                        <div class="file-name">No file chosen</div>
+                                        <div class="file-size">JPEG, PNG, GIF up to 5MB</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Multiple File Input -->
+                    <div class="form-group">
+                        <label class="form-label">Lab Results (Multiple)</label>
+                        <div class="file-input-wrapper">
+                            <input type="file" class="file-input-native" multiple accept=".pdf,.jpg,.jpeg,.png" id="lab-results">
+                            <button type="button" class="file-input-trigger">
+                                📁 Choose Files
+                            </button>
+                            <div class="file-input-display mt-2">
+                                <div class="file-info">
+                                    <div class="file-icon">📎</div>
+                                    <div class="file-details">
+                                        <div class="file-name">No files chosen</div>
+                                        <div class="file-size">PDF, JPG, PNG up to 10MB each</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Medical Specific File Input -->
+                    <div class="form-group">
+                        <label class="form-label">Medical Scan Files</label>
+                        <div class="file-input-wrapper file-input--medical">
+                            <input type="file" class="file-input-native" multiple accept=".dcm,.dicom,.nii" id="medical-scans">
+                            <button type="button" class="file-input-trigger">
+                                🏥 Choose DICOM Files
+                            </button>
+                            <div class="file-input-display mt-2">
+                                <div class="file-info">
+                                    <div class="file-icon">📊</div>
+                                    <div class="file-details">
+                                        <div class="file-name">No DICOM files chosen</div>
+                                        <div class="file-size">DICOM, NIfTI formats</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Dropzones -->
+                <div>
+                    <h3 class="subheader">Drag & Drop Areas</h3>
+                    
+                    <!-- Basic Dropzone -->
+                    <div class="form-group">
+                        <label class="form-label">General Documents Dropzone</label>
+                        <div class="dropzone" data-preview="true">
+                            <input type="file" multiple class="file-input-native">
+                            <div class="dropzone__icon">📁</div>
+                            <div class="dropzone__text">
+                                <div class="dropzone__title">Drop files here or click to browse</div>
+                                <div class="dropzone__subtitle">Supports PDF, images, documents up to 10MB each</div>
+                            </div>
+                            <div class="dropzone__hint">You can drag and drop multiple files</div>
+                        </div>
+                    </div>
+
+                    <!-- Medical Records Dropzone -->
+                    <div class="form-group">
+                        <label class="form-label">Medical Records Dropzone</label>
+                        <div class="dropzone dropzone--medical" data-preview="true">
+                            <input type="file" multiple accept=".pdf,.dcm,.jpg,.jpeg,.png" class="file-input-native">
+                            <div class="dropzone__icon">🏥</div>
+                            <div class="dropzone__text">
+                                <div class="dropzone__title">Drop medical records here</div>
+                                <div class="dropzone__subtitle">DICOM files, lab reports, scan images</div>
+                            </div>
+                            <div class="dropzone__hint">HIPAA compliant secure upload</div>
+                        </div>
+                        
+                        <!-- Upload Progress -->
+                        <div class="upload-progress" style="display: none;">
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 0%"></div>
+                            </div>
+                            <div class="progress-text">Ready to upload</div>
+                        </div>
+                        
+                        <button type="button" class="btn btn-primary mt-3" id="demo-upload-btn">
+                            Upload Medical Records
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Upload Section -->
+            <div class="mt-8">
+                <h3 class="subheader">Emergency File Upload</h3>
+                <div class="alert-card">
+                    <div class="form-group">
+                        <label class="form-label">
+                            <span style="color: var(--color-error-500);">🚨 Critical Patient Documents</span>
+                        </label>
+                        <div class="dropzone dropzone--medical" data-preview="true">
+                            <input type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.dcm" class="file-input-native">
+                            <div class="dropzone__icon">⚠️</div>
+                            <div class="dropzone__text">
+                                <div class="dropzone__title">Urgent: Drop critical patient files here</div>
+                                <div class="dropzone__subtitle">ECG readings, emergency scans, critical lab results</div>
+                            </div>
+                            <div class="dropzone__hint">Files will be immediately available to emergency staff</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 mt-3">
+                        <button type="button" class="btn btn-critical">
+                            🚨 Mark as Urgent
+                        </button>
+                        <button type="button" class="btn btn-secondary">
+                            Notify Treatment Team
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- File Type Examples -->
+            <div class="mt-8">
+                <h3 class="subheader">Supported File Types</h3>
+                <div class="grid grid-cols-4 gap-4">
+                    <div class="vital-card text-center">
+                        <div style="font-size: 2rem;">🖼️</div>
+                        <div class="label mt-2">Medical Images</div>
+                        <div class="caption">DICOM, JPG, PNG</div>
+                    </div>
+                    <div class="vital-card text-center">
+                        <div style="font-size: 2rem;">📄</div>
+                        <div class="label mt-2">Documents</div>
+                        <div class="caption">PDF, DOC, TXT</div>
+                    </div>
+                    <div class="vital-card text-center">
+                        <div style="font-size: 2rem;">📊</div>
+                        <div class="label mt-2">Lab Data</div>
+                        <div class="caption">CSV, XLS, JSON</div>
+                    </div>
+                    <div class="vital-card text-center">
+                        <div style="font-size: 2rem;">🎬</div>
+                        <div class="label mt-2">Video/Audio</div>
+                        <div class="caption">MP4, AVI, WAV</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <footer class="p-8 text-center" style="color: var(--color-gray-500);">
             <p class="body-regular">Patient Management System Design System Demo</p>
             <p class="caption mt-2">Built with healthcare usability and accessibility in mind</p>
@@ -680,5 +853,6 @@
     </div>
 
     <script src="scripts/scripts.js"></script>
+    <script src="scripts/file-upload.js"></script>
 </body>
 </html>
